@@ -1,0 +1,16 @@
+{
+  "name": "sesame-openai-realtime-proxy",
+  "version": "1.0.0",
+  "description": "WebSocket proxy exposing OpenAI Realtime-style events over Sesame AI backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "NODE_ENV=development node src/server.js"
+  },
+  "engines": {
+    "node": ">=16.14"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
